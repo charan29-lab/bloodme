@@ -1,0 +1,1 @@
+-- Intentionally empty. Fictional records stay in the browser.

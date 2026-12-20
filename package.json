@@ -1,0 +1,48 @@
+{
+  "name": "bloodme",
+  "version": "1.0.0",
+  "description": "Emergency blood bank discovery and donor matching",
+  "scripts": {
+    "test": "node test.js",
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src",
+    "test:db": "node test-db.js",
+    "preview": "vite preview",
+    "sync:banks": "node --env-file-if-exists=.env.server server/sync.js",
+    "test:banks": "node test-banks.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charan29-lab/bloodme.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/charan29-lab/bloodme/issues"
+  },
+  "homepage": "https://github.com/charan29-lab/bloodme#readme",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@supabase/supabase-js": "^2.120.1",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-leaflet": "^5.0.0",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react": "^7.37.5",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}

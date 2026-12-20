@@ -1,0 +1,770 @@
+[
+  {
+    "id": "283243",
+    "name": "All India Institute Of Medical Sciences Blood Centre Mangalagiri",
+    "address": "IPD Block, Ground Floor, AIIMS Managalgiri, Managalgiri, Dist. Guntur",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Mangalagiri",
+    "phone": "9440106689",
+    "email": "chaitanya.ihbt@aiimsmangalagiri.edu.in",
+    "latitude": 16.4446,
+    "longitude": 80.5848,
+    "retrieved_at": "2026-12-20T13:40:58.087Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 41,
+        "source_updated_at": "2026-12-20 08:45:19"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 3,
+        "source_updated_at": "2026-12-20 08:45:19"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 47,
+        "source_updated_at": "2026-12-20 08:45:19"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 6,
+        "source_updated_at": "2026-12-20 08:45:19"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 81,
+        "source_updated_at": "2026-12-20 08:45:19"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 4,
+        "source_updated_at": "2026-12-20 08:45:19"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 14,
+        "source_updated_at": "2026-12-20 08:45:19"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 08:45:19"
+      }
+    ]
+  },
+  {
+    "id": "2810",
+    "name": "District Hospital Blood Center Tenali",
+    "address": "Ground Floor, Hospital Premises, Chenchupeta, NEAR MARKET YARD , Tenali, Dist. Guntur",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Tenali",
+    "phone": "9618511666",
+    "email": "tenalibloodbank@gmail.com",
+    "latitude": 16.24479,
+    "longitude": 80.63774,
+    "retrieved_at": "2026-12-20T13:40:58.087Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-19 09:58:02"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-19 09:58:02"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-19 09:58:02"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-19 09:58:02"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-19 09:58:02"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-19 09:58:02"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-19 09:58:02"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-19 09:58:02"
+      }
+    ]
+  },
+  {
+    "id": "28139",
+    "name": "INDIAN RED CROSS SOCIETY BLOOD  CENTRE",
+    "address": "Do. No 26-15-21,Z.P.Compound,Nagaram Palem, Do. No 26-15-21,Z.P.Compound,Nagaram Palem, Guntur, Dist. Guntur",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Guntur",
+    "phone": "08632215656",
+    "email": "redcrossguntur@yahoo.co.in",
+    "latitude": 16.29378,
+    "longitude": 80.43263,
+    "retrieved_at": "2026-12-20T13:40:58.087Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 5,
+        "source_updated_at": "2026-12-20 08:33:24"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 08:33:24"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 4,
+        "source_updated_at": "2026-12-20 08:33:24"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 08:33:24"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 08:33:24"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 08:33:24"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 08:33:24"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 08:33:24"
+      }
+    ]
+  },
+  {
+    "id": "282626",
+    "name": "Rainbow Blood Centre Guntur",
+    "address": "M/s. Rainboww  Blood Bank,(A Unit of Kanneganti Foundation),, Guntur, Dist. Guntur",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Guntur",
+    "phone": "9492452345",
+    "email": "rainbowwbloodbank@gmail.com",
+    "latitude": 16.291519,
+    "longitude": 80.454159,
+    "retrieved_at": "2026-12-20T13:40:58.087Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 18,
+        "source_updated_at": "2026-12-20 09:45:17"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 16,
+        "source_updated_at": "2026-12-20 09:45:17"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 20,
+        "source_updated_at": "2026-12-20 09:45:17"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 3,
+        "source_updated_at": "2026-12-20 09:45:17"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:45:17"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:45:17"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:45:17"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:45:17"
+      }
+    ]
+  },
+  {
+    "id": "283873",
+    "name": "Ramesh Hospitals Blood Centre Guntur",
+    "address": "Dno: 26-14-1, Collectorate Road, Nagaram palem, Guntur, Guntur, Dist. Guntur",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Guntur",
+    "phone": "7036666081",
+    "email": "bloodbank@rameshhospitals.com",
+    "latitude": 16.29313,
+    "longitude": 80.43297,
+    "retrieved_at": "2026-12-20T13:40:58.087Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 5,
+        "source_updated_at": "2026-12-20 09:40:39"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 8,
+        "source_updated_at": "2026-12-20 09:40:39"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 09:40:39"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 13,
+        "source_updated_at": "2026-12-20 09:40:39"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:40:39"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:40:39"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:40:39"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:40:39"
+      }
+    ]
+  },
+  {
+    "id": "2927",
+    "name": "St. JosephS General Hospital Blood Centre",
+    "address": "St. JosephS General Hospital Blood Centre, OPP GOVT.GENERAL HOSPITAL,GUNTUR, Guntur, Dist. Guntur",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Guntur",
+    "phone": "8610193743",
+    "email": "stjhbbgnt@gmail.com",
+    "latitude": 16.29752,
+    "longitude": 80.44116,
+    "retrieved_at": "2026-12-20T13:40:58.087Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:01:12"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:01:12"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:01:12"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:01:12"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:01:12"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:01:12"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:01:12"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:01:12"
+      }
+    ]
+  },
+  {
+    "id": "284561",
+    "name": "Thalassemia Needs Blood Centre Guntur",
+    "address": "D.No 8-27-159, 1st  2nd floor, Beside mourya dhaba, Basava Tarakaram Nagar,, Guntur, Dist. Guntur",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "city": "Guntur",
+    "phone": "7416553344",
+    "email": "thalassemianeedsbloodcentre@gmail.com",
+    "latitude": 16.3141899,
+    "longitude": 80.4654743,
+    "retrieved_at": "2026-12-20T13:40:58.087Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 4,
+        "source_updated_at": "2026-12-20 10:51:46"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 10:51:46"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 5,
+        "source_updated_at": "2026-12-20 10:51:46"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 10:51:46"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 10:51:46"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:51:46"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:51:46"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:51:46"
+      }
+    ]
+  },
+  {
+    "id": "283962",
+    "name": "Andhra Hospital Blood Bank",
+    "address": "#16-72/1, 2nd Floor , Opp High School ,Gollapudi, Vijayawada, Dist. NTR",
+    "state": "Andhra Pradesh",
+    "district": "NTR",
+    "city": "Vijayawada",
+    "phone": "9989557555",
+    "email": "andhrahospitalsbvpm@hotmail.com",
+    "latitude": null,
+    "longitude": null,
+    "retrieved_at": "2026-12-20T13:40:57.964Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 3,
+        "source_updated_at": "2026-12-20 10:41:24"
+      },
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:41:24"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:41:24"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:41:24"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:41:24"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:41:24"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:41:24"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:41:24"
+      }
+    ]
+  },
+  {
+    "id": "28126",
+    "name": "Government General Hospital Blood bank Vijayawada",
+    "address": "SMC Campus, Ringroad, Gunadala, Vijayawada, Vijayawada, Dist. NTR",
+    "state": "Andhra Pradesh",
+    "district": "NTR",
+    "city": "Vijayawada",
+    "phone": "9441031069",
+    "email": "gghbbvij@gmail.com",
+    "latitude": 16.513339,
+    "longitude": 80.618989,
+    "retrieved_at": "2026-12-20T13:40:57.964Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 09:10:34"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 09:10:34"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 09:10:34"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 09:10:34"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 09:10:34"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 09:10:34"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 09:10:34"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 09:10:34"
+      }
+    ]
+  },
+  {
+    "id": "2909",
+    "name": "Indian Red Cross Society Blood Centre Vijayawada",
+    "address": "Door No.26-5-5, G.S. Raju Street, Gandhi Nagar, Vijayawada,A, Vijayawada, Dist. NTR",
+    "state": "Andhra Pradesh",
+    "district": "NTR",
+    "city": "Vijayawada",
+    "phone": "8977008540",
+    "email": "redcrosskrishna@gmail.com",
+    "latitude": 16.506174,
+    "longitude": 80.648015,
+    "retrieved_at": "2026-12-20T13:40:57.964Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 41,
+        "source_updated_at": "2026-12-20 00:12:53"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 63,
+        "source_updated_at": "2026-12-20 00:12:53"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 00:12:53"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 59,
+        "source_updated_at": "2026-12-20 00:12:53"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 5,
+        "source_updated_at": "2026-12-20 00:12:53"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 14,
+        "source_updated_at": "2026-12-20 00:12:53"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 00:12:53"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 00:12:53"
+      }
+    ]
+  },
+  {
+    "id": "282628",
+    "name": "New City Blood Centre",
+    "address": "M/s. New City  Blood Bank (A Unit of Rural and Urban Develop, Vijayawada, Dist. NTR",
+    "state": "Andhra Pradesh",
+    "district": "NTR",
+    "city": "Vijayawada",
+    "phone": "9963799994",
+    "email": "ncbbvijayawada@gmail.com",
+    "latitude": 16.508759,
+    "longitude": 80.61851,
+    "retrieved_at": "2026-12-20T13:40:57.964Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 4,
+        "source_updated_at": "2026-12-20 10:32:23"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 10:32:23"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 10:32:23"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 3,
+        "source_updated_at": "2026-12-20 10:32:23"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 10:32:23"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 4,
+        "source_updated_at": "2026-12-20 10:32:23"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 10:32:23"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 10:32:23"
+      }
+    ]
+  },
+  {
+    "id": "283466",
+    "name": "Vijayasri Blood Centre Vijayawada",
+    "address": "D/No:29-19-27 opp :andhra bank &HDFC bank ATMS, Dornakal Rd,, Vijayawada, Dist. NTR",
+    "state": "Andhra Pradesh",
+    "district": "NTR",
+    "city": "Vijayawada",
+    "phone": "9392120187",
+    "email": "vijayasribloodbankvja@gmail.com",
+    "latitude": null,
+    "longitude": null,
+    "retrieved_at": "2026-12-20T13:40:57.964Z",
+    "source_url": "https://eraktkosh.mohfw.gov.in/eraktkoshPortal/#/publicPages/bloodBankDirectory",
+    "inventory": [
+      {
+        "blood_group": "A+",
+        "component": "Packed Red Blood Cells",
+        "units": 2,
+        "source_updated_at": "2026-12-20 11:30:02"
+      },
+      {
+        "blood_group": "B+",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 11:30:02"
+      },
+      {
+        "blood_group": "O+",
+        "component": "Packed Red Blood Cells",
+        "units": 3,
+        "source_updated_at": "2026-12-20 11:30:02"
+      },
+      {
+        "blood_group": "AB+",
+        "component": "Packed Red Blood Cells",
+        "units": 1,
+        "source_updated_at": "2026-12-20 11:30:02"
+      },
+      {
+        "blood_group": "A-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 11:30:02"
+      },
+      {
+        "blood_group": "B-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 11:30:02"
+      },
+      {
+        "blood_group": "O-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 11:30:02"
+      },
+      {
+        "blood_group": "AB-",
+        "component": "Packed Red Blood Cells",
+        "units": 0,
+        "source_updated_at": "2026-12-20 11:30:02"
+      }
+    ]
+  }
+]
